@@ -1,0 +1,37 @@
+{
+ "name": "PLANDER'S BREAK TIME",
+ "short_name": "BREAK TIME",
+ "description": "폰 하나로 다 같이! 핀볼, 사다리타기, 돌림판, 윷놀이, 라이어, 마피아, 밸런스",
+ "lang": "ko",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#1540b8",
+ "theme_color": "#1540b8",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
